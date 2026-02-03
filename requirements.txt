@@ -1,0 +1,14 @@
+pynput
+sounddevice
+numpy
+pandas
+scikit-learn
+google-generativeai
+pystray
+Pillow
+python-dotenv
+mediapipe
+opencv-python
+matplotlib
+scipy
+seaborn

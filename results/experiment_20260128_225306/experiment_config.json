@@ -1,0 +1,11 @@
+{
+  "seed": 42,
+  "n_users": 30,
+  "duration_hours": 168,
+  "timestamp": "2026-01-28T22:53:06.331414",
+  "modes": [
+    "rl",
+    "fixed",
+    "random"
+  ]
+}

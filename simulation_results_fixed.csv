@@ -1,0 +1,1441 @@
+Timestamp,Mode,Entropy,Jitter,Noise_dB,Time_Since_Break,Active_Window,Posture,Action_Proposed,User_Feedback
+2025-11-28 17:36:08,fixed,2.1326,0.8902,32.73,0.00,Visual Studio Code,Slouching,None,None
+2025-11-28 17:36:08,fixed,2.1151,1.0214,42.78,1.00,Chrome,Good,None,None
+2025-11-28 17:36:08,fixed,1.9621,1.0484,56.89,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:08,fixed,2.1140,1.0388,39.25,3.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,1.8629,0.9348,41.29,4.00,Visual Studio Code,Slouching,None,None
+2025-11-28 17:36:09,fixed,2.0283,1.2803,56.41,5.00,Visual Studio Code,Slouching,None,None
+2025-11-28 17:36:09,fixed,2.1023,1.0882,59.75,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0615,0.9642,55.07,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1174,1.3760,40.98,8.00,Visual Studio Code,Slouching,None,None
+2025-11-28 17:36:09,fixed,2.1320,1.1518,54.89,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1878,1.3100,38.18,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1624,1.3099,57.69,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0108,1.5753,37.74,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1293,1.5220,39.79,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9950,1.2351,58.61,14.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.1128,1.6528,38.48,15.00,Visual Studio Code,Slouching,None,None
+2025-11-28 17:36:09,fixed,2.0633,1.9011,49.97,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0656,1.6170,43.20,17.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1581,1.7864,48.36,18.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,1.8462,1.6842,31.30,19.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.2108,1.9923,43.87,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:09,fixed,2.1199,0.7587,41.43,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1736,0.6310,34.22,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1230,0.9996,57.42,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1601,1.0709,51.37,4.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.0468,1.1175,38.96,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1858,0.9752,51.75,6.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.0318,0.9810,48.36,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.2480,0.9758,59.66,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1891,0.7956,42.90,9.00,Visual Studio Code,Slouching,None,None
+2025-11-28 17:36:09,fixed,2.1757,1.2119,38.36,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1389,1.1000,56.47,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1652,0.9608,33.11,12.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.1546,1.2690,35.45,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0370,1.1615,31.36,14.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9465,1.1564,45.23,15.00,Visual Studio Code,Slouching,None,None
+2025-11-28 17:36:09,fixed,1.9575,1.3697,59.94,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.2186,1.8612,35.01,17.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1663,1.2635,35.16,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0922,1.6280,33.74,19.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9811,1.2829,39.33,20.00,Chrome,Good,Eye Rest,Dismiss
+2025-11-28 17:36:09,fixed,2.1620,0.5767,53.84,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0633,0.4825,48.09,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1866,0.5607,34.36,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.2099,0.5927,52.14,4.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.1719,0.7076,46.48,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1891,0.6279,57.18,6.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,1.9707,0.7819,55.61,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0512,0.8715,47.17,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1530,0.7755,59.78,9.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.0589,0.7414,39.14,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0960,0.6287,42.24,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9622,0.8923,34.12,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0414,0.8984,48.28,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1942,0.9933,51.00,14.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1007,1.2175,59.97,15.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.2628,0.8942,33.90,16.00,Chrome,Slouching,None,None
+2025-11-28 17:36:09,fixed,2.1753,0.9527,32.70,17.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0727,1.4170,43.11,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1835,1.0016,39.88,19.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.2189,1.3873,36.46,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:09,fixed,2.0255,0.3891,42.38,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1199,0.4591,31.57,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.2199,0.3873,56.23,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0690,0.4607,38.32,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0763,0.6682,35.06,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0864,0.5944,37.27,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0399,0.6732,42.24,7.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,1.9757,0.7530,52.19,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9622,0.6774,56.29,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1652,0.5913,38.99,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1858,0.6893,50.93,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0414,0.6198,52.26,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1134,0.6144,56.75,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9747,0.8187,54.90,14.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1639,0.7811,39.86,15.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.1611,0.9473,53.50,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1307,0.6669,51.66,17.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.2169,0.7241,50.49,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1552,0.7597,59.31,19.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.2022,1.0333,48.15,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:09,fixed,2.2053,0.4364,32.24,1.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.2084,0.4216,45.48,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.2259,0.4687,37.17,3.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.1487,0.4647,41.53,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.2231,0.5485,57.41,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1199,0.6791,52.45,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9179,0.5485,54.56,7.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.1314,0.5854,45.67,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9805,0.6102,31.03,9.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,1.9654,0.6156,31.16,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1669,0.5465,35.90,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1202,0.6470,30.08,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.8915,0.7109,59.25,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0815,0.7534,30.33,14.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1151,0.7729,43.57,15.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1598,0.8217,36.33,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1091,0.6286,49.52,17.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1641,0.9242,48.62,18.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.0818,1.0393,50.49,19.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.1604,0.7675,56.59,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:09,fixed,1.8562,0.4436,41.70,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9972,0.4182,30.74,2.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,1.9933,0.5458,41.95,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1340,0.5930,38.04,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1168,0.5331,35.66,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1274,0.5628,52.89,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1905,0.6073,49.68,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1236,0.6929,54.21,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9652,0.5904,49.39,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0410,0.7918,42.32,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1097,0.7227,49.56,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0360,0.7429,48.10,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1682,0.5508,58.91,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.8740,0.6040,51.49,14.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.1117,0.7086,50.27,15.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0315,1.1797,46.20,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9992,0.9367,33.75,17.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1298,0.7995,35.59,18.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.0684,1.1260,52.42,19.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0683,0.9043,44.82,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:09,fixed,2.2067,0.4100,40.07,1.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.1637,0.4334,45.48,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9393,0.5771,46.11,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1020,0.4907,49.54,4.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,1.9228,0.5330,55.11,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0577,0.3964,52.16,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.2096,0.6312,35.10,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9832,0.7375,52.21,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1858,0.5511,32.46,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1980,0.6101,54.01,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9118,0.5549,38.11,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.7991,0.7220,36.23,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1648,0.8110,33.63,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.2197,0.7509,55.70,14.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.2303,1.0341,44.78,15.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.1242,0.9639,50.45,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0715,1.0222,34.00,17.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1326,1.0228,47.42,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1321,0.8631,56.67,19.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.1074,0.6042,35.50,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:09,fixed,1.9795,0.4841,58.12,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0226,0.5311,33.82,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0923,0.4540,43.33,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1523,0.5283,32.67,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0763,0.5655,46.94,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0351,0.5749,30.32,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1352,0.6065,31.96,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9954,0.5526,55.50,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0451,0.5507,44.07,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1988,0.9190,51.78,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0869,0.6969,58.22,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1798,0.7532,37.60,12.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.1015,0.6559,35.96,13.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,1.9857,0.6791,32.15,14.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9939,0.6698,45.02,15.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1750,0.6660,44.26,16.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.1416,0.8880,58.77,17.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1405,0.8602,33.96,18.00,Visual Studio Code,Slouching,None,None
+2025-11-28 17:36:09,fixed,2.1215,0.8886,30.18,19.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0961,1.0050,50.17,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:09,fixed,2.1340,0.4543,41.18,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9754,0.4432,43.41,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1771,0.4840,50.60,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9873,0.4912,33.32,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.7877,0.5619,33.30,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.2339,0.5199,36.05,6.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,1.8728,0.4896,50.40,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1635,0.4713,43.47,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9889,0.4941,35.60,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1832,0.7211,32.05,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9640,0.6009,30.49,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9574,0.8473,56.99,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0978,0.7421,51.38,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1259,0.5772,54.47,14.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0565,0.8876,30.84,15.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0811,1.0025,55.42,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1411,0.8070,40.68,17.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.0781,0.6914,31.01,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0378,1.0501,41.58,19.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1776,0.7491,40.09,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:09,fixed,2.1088,0.4368,32.69,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0862,0.5508,44.72,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0245,0.3785,31.84,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1810,0.5409,59.46,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1031,0.6239,39.14,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9869,0.6736,40.34,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9401,0.5547,38.83,7.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.1852,0.8013,43.01,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.2605,0.5051,34.89,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1764,0.6754,47.85,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9803,0.5991,34.09,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1713,0.7983,53.29,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0862,0.5854,32.11,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0592,0.6648,39.09,14.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.0990,0.7626,35.88,15.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0430,0.8869,58.99,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0658,0.9594,34.28,17.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0023,1.0407,58.93,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0482,0.8069,56.23,19.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1940,0.7379,40.98,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:09,fixed,2.0990,0.5240,31.18,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.2310,0.4672,49.69,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1578,0.4523,47.12,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0532,0.4136,54.40,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.2076,0.4619,45.54,5.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.0073,0.5855,37.65,6.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.1100,0.4823,49.30,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9985,0.7098,46.25,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0758,0.6525,54.93,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1626,0.8262,45.60,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0417,0.5229,32.13,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1756,0.9189,46.34,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1745,0.7093,35.70,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1136,0.9908,44.41,14.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0215,0.6225,54.95,15.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.2058,0.8496,51.40,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0676,0.8738,56.49,17.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1710,1.0485,49.56,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1521,0.8934,48.68,19.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1106,0.8178,40.78,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:09,fixed,2.0277,0.5340,54.78,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1501,0.4006,48.58,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.2342,0.4439,41.92,3.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.1484,0.4287,34.44,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1887,0.6002,43.74,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1287,0.4638,37.11,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1552,0.6771,36.70,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0260,0.5420,55.36,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0899,0.6525,40.62,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0157,0.5882,45.43,10.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.0199,0.8446,31.09,11.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.0032,0.6596,31.78,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0988,0.6959,31.92,13.00,Visual Studio Code,Slouching,None,None
+2025-11-28 17:36:09,fixed,2.0508,0.7270,57.61,14.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1629,0.7814,56.97,15.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.2317,1.0145,56.44,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.2203,0.7473,55.07,17.00,Visual Studio Code,Slouching,None,None
+2025-11-28 17:36:09,fixed,1.8318,0.7386,36.33,18.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.0322,0.9584,40.82,19.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.2551,1.1825,40.11,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:09,fixed,2.0820,0.5665,44.79,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0208,0.4900,44.56,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9658,0.6273,54.03,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1149,0.5203,53.58,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1448,0.4469,52.67,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9945,0.5127,39.85,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0780,0.5718,34.93,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9827,0.8221,48.91,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1032,0.5266,52.19,9.00,Visual Studio Code,Slouching,None,None
+2025-11-28 17:36:09,fixed,1.9502,0.6946,33.75,10.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.0316,0.7875,43.07,11.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.1156,0.9135,50.03,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1694,0.7262,43.03,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1810,0.9332,32.36,14.00,Chrome,Slouching,None,None
+2025-11-28 17:36:09,fixed,2.1808,0.7487,49.10,15.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0684,0.8269,40.54,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0665,0.7513,49.29,17.00,Visual Studio Code,Slouching,None,None
+2025-11-28 17:36:09,fixed,2.1923,0.9449,32.15,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1827,0.9454,50.66,19.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.1982,1.3646,49.38,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:09,fixed,2.0866,0.5313,31.35,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0321,0.4463,58.45,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1453,0.5642,44.72,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.8975,0.5276,59.80,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1219,0.7184,47.89,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1976,0.4387,43.44,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1040,0.5743,41.16,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.2013,0.5984,35.79,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0540,0.6149,41.71,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1211,0.5459,49.84,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9986,0.5523,38.61,11.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.2304,0.7899,35.40,12.00,Visual Studio Code,Slouching,None,None
+2025-11-28 17:36:09,fixed,2.2215,1.0008,43.85,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1352,0.9432,51.37,14.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.1731,0.9116,56.00,15.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.0390,0.8242,47.54,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0915,0.7327,42.28,17.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1029,0.6843,36.17,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.2027,0.8275,52.09,19.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1699,0.7797,52.47,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:09,fixed,2.1083,0.3936,37.09,1.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.1923,0.4019,45.57,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.2190,0.4682,48.09,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0526,0.4192,38.67,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.8774,0.6040,57.95,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0108,0.7135,38.59,6.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.0760,0.5394,50.43,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0924,0.8558,55.97,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1320,0.6433,43.93,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1765,0.7847,53.16,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1230,0.7274,38.47,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9760,0.6216,34.88,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1190,0.7934,41.05,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1258,0.6877,30.92,14.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0931,0.7069,35.89,15.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.2457,0.7264,33.53,16.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.0930,0.7401,48.06,17.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0583,0.8015,37.39,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0510,0.8989,40.65,19.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0495,1.2533,58.45,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:09,fixed,2.1623,0.3803,52.95,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1946,0.5125,43.19,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0809,0.4810,36.14,3.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.0871,0.5306,34.49,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0039,0.5729,53.18,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1577,0.6076,47.38,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0390,0.6071,40.68,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1185,0.7077,36.75,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0767,0.5351,46.73,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9014,0.5562,50.12,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1552,0.6911,45.73,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1143,0.6990,46.04,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1717,0.7224,42.71,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1106,0.5973,55.91,14.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0044,0.6573,47.66,15.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0797,0.8166,31.56,16.00,Chrome,Slouching,None,None
+2025-11-28 17:36:09,fixed,2.0427,0.8006,57.27,17.00,Visual Studio Code,Slouching,None,None
+2025-11-28 17:36:09,fixed,2.0294,1.0690,31.26,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0064,1.2900,57.16,19.00,Visual Studio Code,Slouching,None,None
+2025-11-28 17:36:09,fixed,2.1572,1.0891,56.89,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:09,fixed,2.1078,0.4449,45.24,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1996,0.4303,46.17,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0110,0.4693,44.00,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1199,0.4745,49.05,4.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,1.9109,0.4539,41.73,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.2169,0.6640,58.81,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1383,0.6483,54.23,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1272,0.6055,46.85,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9867,0.6248,54.49,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0653,0.5963,45.08,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.8909,0.6854,54.67,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1049,0.7689,37.93,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1873,0.7169,59.90,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1412,0.6404,31.55,14.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0367,0.8887,59.82,15.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0192,0.7975,34.64,16.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.1431,0.9708,42.36,17.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9544,1.0791,36.54,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1244,1.0533,50.24,19.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.2016,0.9290,33.85,20.00,Visual Studio Code,Slouching,Eye Rest,Dismiss
+2025-11-28 17:36:09,fixed,2.0993,0.3794,47.84,1.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.0458,0.4309,35.24,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1990,0.5530,55.04,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9853,0.4710,33.97,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0953,0.5353,36.69,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1561,0.7279,52.32,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0760,0.7633,42.50,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1287,0.8453,49.86,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0826,0.6897,47.41,9.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.0517,0.7748,58.74,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0719,0.6717,55.36,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0309,0.7499,44.32,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0850,0.6112,42.80,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9968,0.8473,39.85,14.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1604,0.6413,47.57,15.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.1273,0.8184,37.07,16.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,1.9546,0.9641,35.55,17.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1713,0.8393,35.34,18.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.1049,1.0919,51.72,19.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1475,0.8706,53.77,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:09,fixed,2.1499,0.3788,48.54,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0401,0.5177,44.73,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1926,0.5174,38.78,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1261,0.5183,31.67,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9614,0.6142,32.21,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9462,0.6890,34.83,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1889,0.6889,56.15,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.2271,0.7381,54.81,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0876,0.7769,34.37,9.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.1040,0.7180,57.10,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0390,0.8883,56.88,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0887,0.6028,57.86,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0409,0.7321,48.61,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1100,0.7019,59.58,14.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1618,0.7550,54.63,15.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.2479,0.7292,55.77,16.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.0243,0.8791,59.22,17.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.1329,0.7745,35.46,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0207,0.8815,40.04,19.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1295,0.7518,40.95,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:09,fixed,2.1001,0.4739,47.03,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.2097,0.3432,47.54,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0241,0.3534,39.33,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1017,0.4259,58.43,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9117,0.5686,34.68,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1762,0.5195,35.58,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1411,0.5973,36.26,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.2203,0.6442,37.25,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0716,0.5236,48.39,9.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,1.8279,0.6700,48.41,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0520,0.6070,45.18,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1103,0.7189,46.64,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9440,0.7860,47.90,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.2098,0.9778,44.72,14.00,Visual Studio Code,Slouching,None,None
+2025-11-28 17:36:09,fixed,2.1270,0.8350,52.45,15.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1824,1.0152,47.98,16.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,1.9785,0.6172,31.82,17.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0110,0.7467,46.10,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0759,0.8900,54.13,19.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.1714,0.7931,48.10,20.00,Visual Studio Code,Slouching,Eye Rest,Dismiss
+2025-11-28 17:36:09,fixed,2.1142,0.3841,58.14,1.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.1059,0.4816,35.83,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0415,0.5717,50.61,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9143,0.6159,48.01,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1508,0.6863,56.59,5.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.1499,0.6647,42.69,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1784,0.6116,40.85,7.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,1.9305,0.5783,59.74,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1020,0.8188,47.72,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1881,0.5709,52.17,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1151,0.7402,56.65,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0812,0.5862,37.22,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1676,0.9757,39.17,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1722,0.6696,51.74,14.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.0340,0.8353,59.58,15.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.2058,0.9856,36.24,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0717,0.9772,33.60,17.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.0854,1.1789,57.04,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.8112,1.4404,50.10,19.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1523,0.9493,39.93,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:09,fixed,2.0259,0.4935,31.73,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1942,0.6259,59.99,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1720,0.4596,43.97,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1622,0.4288,31.27,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1277,0.6693,37.66,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1541,0.5754,39.05,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9332,0.5715,48.93,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.2401,0.6210,38.63,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.2236,0.5253,35.36,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1948,0.6907,55.58,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0493,0.6400,32.93,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0011,0.8674,40.95,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.2045,0.7466,47.63,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0308,0.7698,35.52,14.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1184,0.8366,36.65,15.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.1473,0.7628,54.88,16.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.0373,0.9056,53.98,17.00,Visual Studio Code,Slouching,None,None
+2025-11-28 17:36:09,fixed,2.2242,1.0398,31.18,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0724,1.0321,36.52,19.00,Chrome,Slouching,None,None
+2025-11-28 17:36:09,fixed,2.0387,1.0036,34.55,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:09,fixed,2.1657,0.4383,49.40,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.2078,0.4237,53.77,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9799,0.4985,40.10,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1654,0.5390,54.46,4.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.0419,0.7057,59.39,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.7829,0.5578,36.65,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1321,0.7750,32.51,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0781,0.6372,59.76,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0712,0.4297,40.60,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9731,0.6318,50.54,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1450,0.4448,32.54,11.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.0100,0.6315,39.54,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1635,0.8346,37.09,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1140,1.1706,55.80,14.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1204,0.7213,44.12,15.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0798,0.9198,59.86,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1855,1.2652,30.31,17.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.0916,0.8407,42.29,18.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.2304,1.0014,34.21,19.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9737,0.8368,42.00,20.00,Visual Studio Code,Slouching,Eye Rest,Dismiss
+2025-11-28 17:36:09,fixed,2.2005,0.3759,35.30,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1450,0.4543,30.86,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1329,0.5368,41.70,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0477,0.5220,40.90,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0086,0.4353,54.54,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1215,0.6227,42.43,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1043,0.5495,44.09,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1722,0.9178,39.40,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9476,0.5421,37.87,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0407,0.6255,55.78,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1726,0.5821,57.18,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1124,0.6146,41.73,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9473,0.9353,35.51,13.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.1711,0.5384,39.58,14.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1976,1.0377,45.70,15.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.0608,0.8274,40.11,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.2126,1.0206,55.02,17.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1108,0.8007,57.09,18.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.1728,1.1350,30.90,19.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1702,0.9319,45.98,20.00,Chrome,Good,Eye Rest,Dismiss
+2025-11-28 17:36:09,fixed,2.1645,0.5260,58.67,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1490,0.5474,32.24,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1046,0.4229,32.75,3.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.1722,0.4541,36.51,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1405,0.4460,30.05,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0874,0.5967,39.36,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.2143,0.6795,32.64,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0754,0.5806,58.41,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0141,0.7907,41.52,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.2395,0.5649,34.11,10.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.0877,0.7892,38.91,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1364,0.6991,36.32,12.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.1307,0.7523,38.92,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1510,0.6223,48.46,14.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1372,0.8029,45.97,15.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.2427,0.9877,35.39,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0058,0.8572,38.23,17.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0947,0.8910,34.44,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0360,1.0190,56.04,19.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.1759,0.7606,44.69,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:09,fixed,2.1256,0.3952,49.44,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9378,0.4933,30.93,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0313,0.5127,32.80,3.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.2656,0.4284,56.95,4.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.0916,0.6375,46.80,5.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,1.9163,0.5277,34.31,6.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.0757,0.4108,56.83,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9353,0.6039,36.54,8.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,1.9646,0.6146,41.26,9.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.2232,0.7417,37.41,10.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.1552,0.5889,49.70,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0399,0.6944,31.95,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1196,0.7429,50.15,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1114,0.7814,41.50,14.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0744,0.7568,32.49,15.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1778,0.9123,32.43,16.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,1.9563,0.7903,40.21,17.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.0893,0.6731,31.06,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0212,0.7573,44.08,19.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1428,0.9335,37.29,20.00,Visual Studio Code,Slouching,Eye Rest,Dismiss
+2025-11-28 17:36:09,fixed,2.2037,0.3957,44.69,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.8524,0.3490,41.27,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0426,0.5522,58.68,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1287,0.4815,34.33,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0263,0.5626,36.25,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0554,0.5639,49.67,6.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.0746,0.6353,53.52,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.2008,0.5945,31.60,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9924,0.5734,56.59,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1989,0.6700,40.36,10.00,Chrome,Slouching,None,None
+2025-11-28 17:36:09,fixed,2.0283,0.5738,59.32,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1343,0.7569,32.24,12.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.0800,0.7141,50.98,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0772,0.8149,42.40,14.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0142,0.8177,44.75,15.00,Visual Studio Code,Slouching,None,None
+2025-11-28 17:36:09,fixed,2.1471,1.0569,31.39,16.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.1847,0.7629,58.90,17.00,Visual Studio Code,Slouching,None,None
+2025-11-28 17:36:09,fixed,2.1748,1.1349,47.40,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0461,0.9835,59.68,19.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1682,0.8265,45.69,20.00,Chrome,Good,Eye Rest,Dismiss
+2025-11-28 17:36:09,fixed,2.0949,0.4501,33.64,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9474,0.4641,52.93,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0813,0.5036,49.11,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0596,0.5737,41.07,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1450,0.3966,53.21,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0379,0.6246,54.02,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1252,0.5393,35.55,7.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.1722,0.6252,59.98,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1787,0.4788,32.87,9.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.1405,0.5104,41.21,10.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.1290,0.7798,53.55,11.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.0641,0.7527,40.89,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9996,0.6822,32.36,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9926,0.7160,40.80,14.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1023,0.8777,53.27,15.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.1847,0.8370,50.31,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1083,1.2089,40.14,17.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1030,0.8617,38.38,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0960,0.6710,57.13,19.00,Chrome,Slouching,None,None
+2025-11-28 17:36:09,fixed,1.9762,0.9459,41.43,20.00,Chrome,Good,Eye Rest,Dismiss
+2025-11-28 17:36:09,fixed,2.1609,0.2915,32.49,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0222,0.4239,31.47,2.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.1587,0.5112,59.98,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0007,0.4839,36.84,4.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.1410,0.5313,38.56,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1422,0.6823,50.13,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.2308,0.6044,47.66,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1663,0.5352,41.11,8.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,1.8706,0.6177,39.08,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1620,0.5830,46.24,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0742,0.6061,57.92,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.7243,0.7496,51.49,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1340,0.9208,52.46,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1397,0.7359,49.73,14.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1746,0.7986,56.85,15.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.0638,0.8113,55.78,16.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.1225,0.8504,32.13,17.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,1.8554,1.0564,58.28,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0947,1.1302,50.12,19.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1835,0.7902,41.60,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:09,fixed,1.9228,0.5575,30.22,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.9461,0.4656,41.42,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,1.8773,0.5647,32.33,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1272,0.5601,33.29,4.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.1088,0.5347,44.02,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1564,0.6599,33.93,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1258,0.5234,40.17,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0959,0.7082,46.54,8.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.1032,0.5475,44.23,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0975,0.6970,30.69,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0213,0.9100,38.52,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1283,0.6853,43.43,12.00,Chrome,Good,None,None
+2025-11-28 17:36:09,fixed,2.0185,0.7564,33.13,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1490,0.6741,59.12,14.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1086,0.7518,39.66,15.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1040,0.8544,40.93,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.1915,1.1950,57.31,17.00,Visual Studio Code,Slouching,None,None
+2025-11-28 17:36:09,fixed,1.9920,0.9363,32.88,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:09,fixed,2.0255,0.8288,35.94,19.00,Visual Studio Code,Slouching,None,None
+2025-11-28 17:36:09,fixed,2.0996,0.7751,35.49,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:09,fixed,2.0772,0.3946,44.73,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1242,0.4538,46.55,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0786,0.5041,42.25,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.9463,0.5932,52.20,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1945,0.6305,33.65,5.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.1506,0.4989,46.34,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.9044,0.6562,49.97,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0546,0.4645,52.59,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1161,0.6699,44.22,9.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.0347,0.6570,58.94,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1583,0.6536,39.71,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.9858,0.6379,49.88,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1473,0.7907,44.52,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0823,0.8576,55.24,14.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0884,0.8528,36.48,15.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0345,0.8851,40.70,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1317,0.6416,43.38,17.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0868,0.7562,42.81,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1643,0.9349,58.56,19.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1097,1.1169,34.62,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:10,fixed,1.9913,0.4029,39.68,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1877,0.4630,42.27,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0028,0.5101,32.59,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0844,0.4815,34.35,4.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.0806,0.5922,49.33,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.8824,0.5464,43.06,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2308,0.6118,38.11,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1326,0.6508,43.48,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2022,0.6248,58.11,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0299,0.5145,54.98,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1796,0.8899,55.12,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.9964,0.7476,45.79,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1943,0.8509,41.45,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2070,0.6644,37.17,14.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.1488,0.7216,42.07,15.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1719,1.1429,54.64,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1470,0.7486,48.44,17.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0328,1.1788,45.25,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.9740,0.6869,37.01,19.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1298,0.9719,58.93,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:10,fixed,2.0266,0.5094,50.98,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0614,0.5907,43.39,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1369,0.4018,33.93,3.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.2143,0.4677,37.49,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0763,0.6866,58.42,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1275,0.6730,42.20,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2058,0.6458,44.88,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1539,0.7144,50.85,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1430,0.4941,56.10,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0312,0.8256,51.51,10.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.1077,0.7409,58.27,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1550,0.6527,59.12,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0641,0.7840,37.99,13.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.0988,0.8248,38.33,14.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0800,0.9190,36.17,15.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0758,0.7995,42.06,16.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,1.8910,0.6954,32.24,17.00,Visual Studio Code,Slouching,None,None
+2025-11-28 17:36:10,fixed,2.0993,0.8693,41.78,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1559,0.8234,40.51,19.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1397,1.3915,44.80,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:10,fixed,1.9443,0.4414,44.75,1.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.0138,0.5789,32.98,2.00,Visual Studio Code,Slouching,None,None
+2025-11-28 17:36:10,fixed,2.2093,0.4044,44.86,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1847,0.4802,44.98,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.9507,0.4755,47.12,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0971,0.5176,38.05,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0432,0.6334,44.35,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1754,0.4893,53.68,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1527,0.5950,31.22,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0407,0.7240,40.08,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2616,0.5992,39.18,11.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.1388,0.5858,42.05,12.00,Visual Studio Code,Slouching,None,None
+2025-11-28 17:36:10,fixed,2.1798,0.8119,47.78,13.00,Visual Studio Code,Slouching,None,None
+2025-11-28 17:36:10,fixed,1.9875,0.9159,57.56,14.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1302,0.8708,56.19,15.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1168,1.0429,59.03,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1655,1.2756,33.68,17.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1261,1.0466,55.54,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1532,0.8307,57.57,19.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2155,0.8805,40.64,20.00,Visual Studio Code,Slouching,Eye Rest,Dismiss
+2025-11-28 17:36:10,fixed,2.1642,0.6774,56.55,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1137,0.4024,46.26,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.9694,0.4128,42.51,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1745,0.5296,44.85,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1940,0.5820,36.92,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0992,0.5146,32.31,6.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.1919,0.7326,56.07,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1699,0.5637,31.33,8.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.1278,0.6399,37.39,9.00,Visual Studio Code,Slouching,None,None
+2025-11-28 17:36:10,fixed,2.0554,0.5689,47.07,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1431,0.9008,30.70,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1906,0.7401,53.43,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0442,0.5684,39.74,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0227,0.6793,39.35,14.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1579,0.7839,54.24,15.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1801,0.9173,45.99,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0458,1.0430,49.43,17.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.1663,1.1348,40.30,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0639,1.0782,43.38,19.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1199,0.9605,53.66,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:10,fixed,2.0398,0.4330,47.15,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1289,0.3974,36.95,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0027,0.4200,50.17,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1199,0.5150,58.97,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2115,0.5401,35.23,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1614,0.7318,48.57,6.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.0130,0.7924,50.07,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1068,0.6685,44.78,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.8774,0.7400,34.47,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0306,0.4404,43.73,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0195,0.6366,47.03,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1762,0.7300,47.58,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1722,0.7369,57.67,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0197,0.7466,44.20,14.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0362,0.8371,54.80,15.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.0451,0.8236,44.08,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2427,0.6529,50.85,17.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.9782,0.9184,34.18,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1880,1.0439,39.68,19.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1161,0.9641,59.29,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:10,fixed,1.9787,0.3748,57.88,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.9439,0.4380,36.95,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.8975,0.4245,37.88,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2531,0.5241,54.26,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1405,0.5368,52.26,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0255,0.6369,51.35,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2141,0.5963,32.39,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1757,0.6224,58.37,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0896,0.6255,53.76,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.9696,0.7961,51.67,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1881,0.4977,47.51,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1699,0.7087,52.58,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1276,0.5183,58.12,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.8902,0.5293,36.44,14.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1105,0.9870,38.29,15.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,1.9548,0.6876,37.15,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2452,1.1044,31.24,17.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0174,0.8000,45.91,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0467,1.1185,33.53,19.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.0487,1.0201,53.21,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:10,fixed,2.1448,0.4238,34.66,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1086,0.5651,47.63,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0749,0.5139,37.02,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.8898,0.4788,31.39,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.8622,0.4683,34.95,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1450,0.4960,30.66,6.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.2054,0.7200,31.99,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.9337,0.7975,41.64,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1752,0.5850,57.23,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.8457,0.4992,38.64,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0611,0.6365,54.48,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1088,0.7781,49.79,12.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.1655,0.7373,52.81,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2236,0.7988,30.78,14.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.1055,0.5860,57.33,15.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1142,0.9489,30.12,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1820,0.8545,59.34,17.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1643,0.6461,35.48,18.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.1817,0.6953,39.08,19.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.1552,1.1585,49.04,20.00,Chrome,Good,Eye Rest,Dismiss
+2025-11-28 17:36:10,fixed,2.2616,0.3739,52.46,1.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.0928,0.4903,39.31,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.9641,0.5208,38.13,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1232,0.4749,36.32,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0726,0.5438,41.78,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0348,0.5419,30.23,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0202,0.5986,51.54,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.8644,0.5247,37.47,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0596,0.5337,32.78,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1190,0.5762,37.46,10.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.1071,0.8355,43.05,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1422,0.5003,53.99,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2747,0.9567,36.50,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1072,0.6742,32.68,14.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2287,0.9139,55.44,15.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2050,0.7310,39.25,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0854,0.8026,32.57,17.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0978,0.9410,31.53,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1527,0.8079,47.87,19.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0370,1.0616,50.98,20.00,Visual Studio Code,Slouching,Eye Rest,Dismiss
+2025-11-28 17:36:10,fixed,1.9714,0.4423,41.81,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0929,0.4611,45.93,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1103,0.6121,59.75,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1314,0.4049,37.04,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.9639,0.7304,37.30,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1934,0.5742,51.59,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0732,0.6213,40.41,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1895,0.5101,48.17,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.9233,0.7155,47.64,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.8506,0.6925,46.88,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2316,0.6902,41.67,11.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.1416,0.5907,36.46,12.00,Visual Studio Code,Slouching,None,None
+2025-11-28 17:36:10,fixed,2.1507,0.7883,45.82,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1729,0.5840,57.94,14.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1804,0.7767,57.79,15.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.1287,0.8176,39.70,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0710,0.7388,42.97,17.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.2293,0.8659,50.78,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0805,0.9433,41.74,19.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.2112,0.9390,35.38,20.00,Chrome,Slouching,Eye Rest,Dismiss
+2025-11-28 17:36:10,fixed,2.1664,0.4190,38.39,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1362,0.5669,46.16,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0038,0.4577,35.20,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1348,0.5923,46.55,4.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.1197,0.4472,56.90,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1960,0.7402,33.80,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1785,0.4676,39.52,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1250,0.4633,31.08,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2036,0.5235,40.70,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1298,0.6325,38.13,10.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,1.9328,0.7636,46.20,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0941,0.6933,57.63,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1708,0.7193,50.98,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1949,0.8822,57.88,14.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0800,0.6694,31.76,15.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0701,1.0090,33.34,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2395,0.8036,42.88,17.00,Visual Studio Code,Slouching,None,None
+2025-11-28 17:36:10,fixed,1.9653,0.8575,56.45,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1487,1.1536,56.53,19.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.0441,1.0556,55.16,20.00,Chrome,Good,Eye Rest,Dismiss
+2025-11-28 17:36:10,fixed,2.0586,0.4438,30.55,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0813,0.5175,38.16,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0930,0.4959,40.49,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1614,0.4042,39.71,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0546,0.4804,59.76,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.9976,0.5629,44.15,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0284,0.5332,40.88,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1093,0.5910,34.43,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1253,0.8431,37.02,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1119,0.6153,55.50,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1277,0.8588,38.30,11.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,1.9354,0.5463,39.38,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2000,0.9179,41.20,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0353,0.7985,30.52,14.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.2012,0.6479,51.27,15.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2115,0.9825,34.58,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0741,0.9411,30.72,17.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1556,0.9980,53.17,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0594,0.6642,39.01,19.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.0695,1.0062,56.36,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:10,fixed,2.0121,0.3990,43.93,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1521,0.4244,42.09,2.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,1.9617,0.5216,49.08,3.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.0062,0.4753,53.42,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2098,0.6599,57.57,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0560,0.5949,34.29,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1013,0.6578,37.83,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1442,0.7299,59.39,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1996,0.7755,48.54,9.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.1825,0.6597,51.72,10.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.1334,0.7462,32.82,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0341,0.7212,34.30,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0298,0.7671,56.06,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0934,0.7102,31.25,14.00,Visual Studio Code,Slouching,None,None
+2025-11-28 17:36:10,fixed,1.9576,0.7984,43.78,15.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.0144,0.9721,46.13,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.9923,1.1376,58.32,17.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2203,0.8310,48.24,18.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.2056,0.8032,50.43,19.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2147,1.0419,44.58,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:10,fixed,2.1528,0.3862,40.05,1.00,Visual Studio Code,Slouching,None,None
+2025-11-28 17:36:10,fixed,2.1127,0.4201,54.84,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0701,0.4235,42.39,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1068,0.4877,57.73,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0202,0.6142,48.35,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0599,0.5362,49.26,6.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,1.9408,0.5722,34.46,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1122,0.5665,52.15,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1290,0.5770,44.48,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0826,0.7173,39.89,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1329,0.9093,54.53,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1419,0.8654,32.30,12.00,Visual Studio Code,Slouching,None,None
+2025-11-28 17:36:10,fixed,2.0789,0.8846,32.78,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1414,0.7018,38.93,14.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2028,0.8358,52.25,15.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1114,0.7834,36.40,16.00,Visual Studio Code,Slouching,None,None
+2025-11-28 17:36:10,fixed,2.0990,0.9451,54.56,17.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1663,0.9916,48.03,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1990,1.0793,46.47,19.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1841,0.7563,59.17,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:10,fixed,2.2132,0.3732,56.12,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.9621,0.5640,44.39,2.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,1.9035,0.3661,36.13,3.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.1244,0.6067,55.57,4.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.1086,0.5169,36.79,5.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,1.9503,0.5308,48.61,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.9878,0.4384,55.59,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0988,0.6313,36.59,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0579,0.5729,34.37,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0417,0.7787,43.79,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1462,0.6288,34.89,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0626,0.7074,40.64,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1218,0.7875,52.11,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1312,0.8077,48.42,14.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0893,0.7183,32.09,15.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1909,0.8767,49.37,16.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.0460,0.8319,41.85,17.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.1601,0.6460,43.91,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0768,0.8874,40.30,19.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.1782,1.0964,44.09,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:10,fixed,2.1885,0.4759,40.28,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1535,0.4630,57.22,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.9661,0.3993,36.15,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0339,0.4812,44.67,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2304,0.4627,51.22,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0716,0.5100,52.16,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1232,0.6386,40.83,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1405,0.5704,30.08,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1023,0.5753,47.68,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0682,0.4077,39.37,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1063,0.4268,53.85,11.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.0358,0.7103,35.70,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1436,0.8222,40.43,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1230,0.7864,55.82,14.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0857,0.8535,36.15,15.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0899,0.8030,32.47,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0298,0.7504,34.46,17.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.1901,0.9043,48.48,18.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.1563,0.9972,47.72,19.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2308,1.0055,49.69,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:10,fixed,2.0802,0.4631,47.10,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0445,0.5639,37.77,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1126,0.3954,42.64,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2296,0.5801,46.25,4.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.1527,0.4975,33.14,5.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.1337,0.4135,42.16,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1541,0.5600,46.64,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1680,0.4718,34.69,8.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.1852,0.7285,53.17,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0805,0.7431,31.06,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1201,0.6825,43.32,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2268,0.5235,58.35,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1010,0.7261,38.79,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0565,0.7620,58.24,14.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.1004,0.8789,33.69,15.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2252,0.7600,52.24,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2515,0.8136,35.89,17.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2271,0.8537,58.75,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.9599,1.0754,57.25,19.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0893,0.8547,55.80,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:10,fixed,1.9923,0.3478,35.44,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1478,0.4203,42.25,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1108,0.4773,44.63,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.8536,0.4222,36.31,4.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.1326,0.6590,30.30,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2045,0.6761,52.58,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2384,0.4785,51.97,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2500,0.4904,36.25,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.9862,0.7200,37.25,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1722,0.6857,56.71,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0430,0.7318,58.78,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2781,0.7021,48.76,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1382,0.7981,30.47,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1465,0.6112,59.54,14.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0904,0.8191,35.96,15.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0823,0.9400,38.76,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1061,0.9939,57.18,17.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.0568,0.8553,52.21,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2045,0.8296,49.26,19.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1561,0.8462,55.57,20.00,Chrome,Good,Eye Rest,Dismiss
+2025-11-28 17:36:10,fixed,1.6852,0.3844,39.77,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0823,0.4681,31.83,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1388,0.5099,38.27,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1230,0.6220,46.28,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0662,0.6256,40.81,5.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.0064,0.5069,49.52,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0625,0.6955,55.92,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0428,0.5373,36.64,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0636,0.7251,56.31,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0254,0.7288,33.87,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1312,0.7817,31.36,11.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.1146,0.7833,35.21,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0768,0.7898,43.69,13.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.0344,0.6396,34.80,14.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0720,0.7702,45.00,15.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1347,0.9371,34.44,16.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.1304,0.8984,42.41,17.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1162,0.8104,30.69,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1782,1.0101,55.36,19.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1620,0.7472,42.85,20.00,Chrome,Good,Eye Rest,Dismiss
+2025-11-28 17:36:10,fixed,2.1996,0.4921,52.91,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0165,0.5355,52.75,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0803,0.3982,39.07,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.9551,0.4248,31.13,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0037,0.5721,33.13,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.9976,0.5378,33.09,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0499,0.6214,39.66,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0718,0.6537,53.44,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0625,0.6281,47.25,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0130,0.6579,39.59,10.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,1.9857,0.8267,52.38,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2047,0.6390,42.62,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2246,0.5833,38.00,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.9654,0.9048,31.21,14.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1411,0.9356,35.42,15.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.9180,0.7000,59.11,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2085,0.7001,60.00,17.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0755,0.8720,45.13,18.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.2304,0.8825,54.36,19.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1590,0.8678,30.06,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:10,fixed,1.9756,0.3988,58.38,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0074,0.3912,52.38,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1665,0.4469,49.11,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.9770,0.6897,46.55,4.00,Visual Studio Code,Slouching,None,None
+2025-11-28 17:36:10,fixed,1.9964,0.5464,47.92,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.9165,0.5754,38.49,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1934,0.5774,55.76,7.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.0963,0.5425,43.33,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1196,0.8367,33.41,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1431,0.7164,47.02,10.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.0699,0.8186,50.67,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1646,0.5772,33.14,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1266,0.5636,45.19,13.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.1377,0.7570,32.82,14.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1009,0.7998,56.87,15.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0947,0.8177,32.94,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0661,1.0604,33.08,17.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1155,0.6828,56.01,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0189,0.9140,32.30,19.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.2271,1.1143,47.80,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:10,fixed,2.1083,0.3499,45.90,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0362,0.4657,52.80,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.9926,0.4034,42.65,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1818,0.4000,55.77,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1211,0.4535,35.96,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1699,0.5986,50.41,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0603,0.5207,49.83,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0040,0.4848,59.36,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.9803,0.5012,38.94,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2174,0.6523,42.12,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1851,0.8109,41.89,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2436,0.6458,50.64,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1951,0.7898,46.66,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0437,0.6407,59.97,14.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1973,0.8783,42.25,15.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.0273,0.7412,34.13,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1798,0.6767,59.69,17.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1250,1.0237,35.71,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2058,0.7944,44.24,19.00,Visual Studio Code,Slouching,None,None
+2025-11-28 17:36:10,fixed,2.1374,1.0742,53.18,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:10,fixed,2.2211,0.5239,42.43,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1168,0.4268,55.91,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1589,0.5541,36.03,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0885,0.6069,39.80,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1572,0.6250,40.29,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1556,0.4638,48.42,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1340,0.6041,38.11,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0805,0.6810,55.56,8.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.1283,0.5089,52.86,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1892,0.6910,50.42,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2537,0.8082,39.57,11.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.1391,0.7505,44.72,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2432,0.7638,33.91,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0151,0.7481,46.04,14.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1552,0.8068,58.53,15.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.9881,0.9834,53.98,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2359,1.0183,30.72,17.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1510,1.1054,54.82,18.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.1501,0.9008,44.38,19.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1626,1.0611,41.52,20.00,Chrome,Good,Eye Rest,Dismiss
+2025-11-28 17:36:10,fixed,1.9207,0.3808,38.67,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.9590,0.3639,30.37,2.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.1450,0.5865,35.91,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0858,0.4763,47.27,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1304,0.7474,38.14,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0343,0.5669,30.19,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0706,0.6868,44.42,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0054,0.4592,31.11,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1578,0.7957,56.46,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1230,0.7272,40.54,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2376,0.7868,31.90,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0426,0.7576,42.46,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0594,0.6383,48.04,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0981,0.8137,57.39,14.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0819,0.7744,31.84,15.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.1306,1.0580,38.71,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1597,0.6976,56.35,17.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1496,0.9714,57.06,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0857,0.7623,49.48,19.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1405,0.7055,50.83,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:10,fixed,2.0226,0.4414,41.94,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1360,0.4612,40.27,2.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,1.9566,0.5387,39.83,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.9516,0.4896,49.74,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0367,0.6460,38.35,5.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.0391,0.6925,53.89,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1360,0.5981,44.39,7.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,1.9874,0.6642,53.64,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1238,0.7473,32.89,9.00,Visual Studio Code,Slouching,None,None
+2025-11-28 17:36:10,fixed,2.1244,0.6053,36.80,10.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.0006,0.6945,52.57,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1431,0.6713,30.14,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2149,0.7524,36.42,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1389,0.5515,50.95,14.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1134,0.8342,42.02,15.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1232,1.0342,58.04,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1476,1.0980,34.59,17.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2011,0.8380,31.51,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.9775,1.0070,34.25,19.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.8715,1.1362,57.58,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:10,fixed,2.0930,0.4703,43.15,1.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.1499,0.5077,56.42,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1790,0.4126,50.46,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0254,0.4166,30.02,4.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.1422,0.5987,50.28,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.6829,0.5565,32.87,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2101,0.6123,58.23,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1347,0.7469,37.58,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0498,0.6268,45.74,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0990,0.7776,47.69,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1204,0.7702,57.18,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0958,0.6767,55.72,12.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.1199,0.6446,35.51,13.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.1080,0.7018,33.11,14.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.1044,0.9149,31.55,15.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.0251,0.6978,43.15,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0228,1.1101,44.27,17.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1182,0.7367,33.18,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1833,0.9736,56.97,19.00,Visual Studio Code,Slouching,None,None
+2025-11-28 17:36:10,fixed,2.1748,1.0086,55.46,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:10,fixed,2.0891,0.4027,43.66,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0904,0.5038,48.60,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0370,0.5223,35.51,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2333,0.4144,38.84,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0323,0.6559,42.27,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1079,0.4753,35.38,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1151,0.6294,53.60,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0359,0.5319,52.88,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1304,0.6908,55.03,9.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.0189,0.5527,52.63,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1345,0.6384,57.88,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.9047,0.6945,40.78,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1275,0.7892,50.00,13.00,Visual Studio Code,Slouching,None,None
+2025-11-28 17:36:10,fixed,2.0371,1.0367,50.16,14.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0624,0.8733,36.79,15.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0195,0.8113,39.28,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1134,0.8180,53.99,17.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.0814,1.0249,30.81,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1693,1.0489,46.33,19.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2116,1.0864,35.97,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:10,fixed,2.2124,0.4345,59.08,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0638,0.3953,56.10,2.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.1459,0.4705,46.67,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1153,0.4880,38.41,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1286,0.5115,39.44,5.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,1.8550,0.4192,58.82,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0857,0.5224,37.51,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1614,0.5045,50.29,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.9889,0.5754,44.25,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.8516,0.7002,44.09,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0821,0.8402,57.96,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2226,0.7444,54.99,12.00,Chrome,Slouching,None,None
+2025-11-28 17:36:10,fixed,2.1567,0.7099,36.21,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0972,1.0422,37.07,14.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1091,0.8789,47.45,15.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,1.9373,0.9350,50.11,16.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.2099,0.9229,35.00,17.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0798,0.9305,38.43,18.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.1293,0.8693,50.57,19.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0953,0.7914,31.32,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:10,fixed,2.0522,0.4148,43.50,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2237,0.6226,36.83,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2351,0.3166,35.92,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1733,0.4793,39.50,4.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.0619,0.4740,51.26,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1323,0.4920,42.57,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0507,0.5861,42.68,7.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,1.9358,0.6604,53.06,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1137,0.7599,54.26,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2265,0.6888,33.90,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1098,0.6094,38.09,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1204,0.7325,48.98,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2243,0.8118,42.97,13.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.1886,0.7403,36.15,14.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.1818,0.6874,33.10,15.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2050,0.7201,54.50,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2537,0.8057,34.34,17.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1779,0.9357,39.40,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2163,1.1973,48.56,19.00,Visual Studio Code,Slouching,None,None
+2025-11-28 17:36:10,fixed,2.0152,1.0051,43.61,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:10,fixed,2.0986,0.4610,35.16,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2034,0.4267,45.91,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1550,0.4257,37.33,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1287,0.5987,53.98,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1329,0.5841,39.61,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1707,0.4588,33.51,6.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.1550,0.5713,30.26,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0427,0.7667,37.33,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0625,0.6270,47.64,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1835,0.6420,41.31,10.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.1530,0.8516,46.26,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1417,0.6475,42.03,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0653,0.5770,45.68,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1402,0.8231,32.76,14.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.2321,0.7862,39.38,15.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1411,0.8842,37.00,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.9827,1.0623,54.86,17.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0581,0.9102,47.96,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1528,0.8532,35.31,19.00,Visual Studio Code,Slouching,None,None
+2025-11-28 17:36:10,fixed,1.9125,0.8889,47.30,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:10,fixed,2.0342,0.4460,44.17,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1051,0.5265,57.33,2.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.0603,0.5291,50.28,3.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.2362,0.4997,42.13,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1878,0.5063,44.88,5.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,1.9789,0.4467,42.78,6.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.0699,0.5600,50.06,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1174,0.6258,57.77,8.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.0691,0.6568,47.88,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0613,0.5874,34.32,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1391,0.5554,53.67,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1351,0.8416,39.29,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1035,0.7502,59.25,13.00,Visual Studio Code,Slouching,None,None
+2025-11-28 17:36:10,fixed,2.1386,0.6619,30.55,14.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.8974,1.0545,55.86,15.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0636,1.0971,37.07,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1329,0.6816,59.98,17.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1465,0.8552,36.47,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0331,1.0172,52.49,19.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0588,0.7682,49.92,20.00,Chrome,Good,Eye Rest,Dismiss
+2025-11-28 17:36:10,fixed,2.2067,0.3914,31.40,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.9229,0.4257,54.73,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0222,0.4444,52.32,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.9845,0.5043,42.67,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0797,0.5630,30.73,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1938,0.5156,38.87,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1088,0.5325,49.52,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1199,0.6384,35.88,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0262,0.5244,50.86,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0187,0.7822,54.32,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0649,0.7562,43.17,11.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.0895,0.6131,53.02,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1156,0.7988,31.07,13.00,Chrome,Good,None,None
+2025-11-28 17:36:10,fixed,2.2203,0.6130,47.28,14.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.2028,0.8807,39.66,15.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.9371,0.8360,36.45,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,1.8851,0.7970,33.59,17.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1959,1.1181,55.31,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.1619,0.9799,43.96,19.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0410,0.8218,44.65,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:10,fixed,2.1539,0.4601,46.92,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0503,0.5112,46.74,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:10,fixed,2.0993,0.4650,52.95,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1454,0.4177,58.72,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.0579,0.5858,40.59,5.00,Chrome,Good,None,None
+2025-11-28 17:36:11,fixed,2.0721,0.4815,43.25,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,1.7965,0.6477,41.01,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,1.9915,0.6974,50.59,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.0731,0.7735,32.73,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1631,0.5941,36.09,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1106,0.6845,55.54,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1982,0.7925,44.76,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.0429,0.5471,55.39,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,1.9529,0.8502,40.29,14.00,Chrome,Good,None,None
+2025-11-28 17:36:11,fixed,2.1982,0.8463,55.85,15.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1855,0.8249,43.91,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1151,0.8939,35.10,17.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1651,0.8792,42.71,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.0412,0.8685,43.54,19.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1540,0.9200,32.33,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:11,fixed,2.1145,0.4085,49.20,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.2248,0.5761,56.82,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1510,0.4666,43.99,3.00,Chrome,Good,None,None
+2025-11-28 17:36:11,fixed,2.1156,0.5333,32.75,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,1.9153,0.5396,34.71,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1092,0.5253,38.53,6.00,Chrome,Good,None,None
+2025-11-28 17:36:11,fixed,2.1590,0.5717,30.41,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.0868,0.5963,37.88,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.0871,0.6048,39.83,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1688,0.5511,55.23,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1360,0.7571,49.08,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1776,0.6055,42.72,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1827,0.7918,45.06,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,1.9424,0.5362,31.47,14.00,Chrome,Good,None,None
+2025-11-28 17:36:11,fixed,2.1023,0.8071,39.22,15.00,Chrome,Good,None,None
+2025-11-28 17:36:11,fixed,2.1171,0.7902,39.00,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.0628,0.9547,49.74,17.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1847,0.8082,54.10,18.00,Chrome,Good,None,None
+2025-11-28 17:36:11,fixed,2.1151,0.8779,50.66,19.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,1.8762,0.9726,57.15,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:11,fixed,2.0528,0.4738,35.75,1.00,Chrome,Good,None,None
+2025-11-28 17:36:11,fixed,2.0931,0.3656,40.62,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1770,0.4983,44.12,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.2395,0.4163,57.31,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.0312,0.5157,31.27,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.0294,0.6701,39.16,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1563,0.5029,37.90,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1838,0.6937,49.38,8.00,Chrome,Good,None,None
+2025-11-28 17:36:11,fixed,2.1678,0.6458,53.55,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.0759,0.7599,58.23,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1852,0.6462,31.20,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.0907,0.6789,39.76,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1108,0.6510,57.25,13.00,Chrome,Good,None,None
+2025-11-28 17:36:11,fixed,2.0723,0.8490,56.98,14.00,Chrome,Good,None,None
+2025-11-28 17:36:11,fixed,1.9535,0.7946,30.34,15.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.2268,0.8273,41.13,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.0610,0.7040,56.05,17.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1612,0.8849,46.65,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1360,0.8351,58.65,19.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.0245,1.0424,36.50,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:11,fixed,2.0548,0.3886,36.33,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,1.9299,0.3542,55.98,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.2231,0.5626,35.63,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1895,0.4838,36.91,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1211,0.4903,43.88,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1566,0.4791,57.64,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,1.9767,0.6041,35.50,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1671,0.7875,51.90,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,1.9278,0.5571,53.66,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1592,0.7746,34.93,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.0211,0.5907,45.22,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,1.9516,0.6266,57.29,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.0846,0.6505,51.66,13.00,Chrome,Good,None,None
+2025-11-28 17:36:11,fixed,2.0646,0.8492,55.78,14.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1150,0.7759,48.58,15.00,Chrome,Good,None,None
+2025-11-28 17:36:11,fixed,2.1795,0.7501,58.67,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.0506,0.8971,37.04,17.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.0407,0.8373,41.22,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1634,1.0635,32.48,19.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1023,1.0723,42.97,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:11,fixed,2.1691,0.5434,56.17,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,1.9964,0.5339,55.21,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.0320,0.5211,43.57,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.0170,0.4731,54.44,4.00,Chrome,Good,None,None
+2025-11-28 17:36:11,fixed,2.0947,0.4276,35.77,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.0934,0.6026,48.35,6.00,Chrome,Good,None,None
+2025-11-28 17:36:11,fixed,2.1815,0.4792,33.33,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,1.9461,0.7513,36.61,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,1.9751,0.8255,33.99,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,1.9022,0.5801,33.96,10.00,Visual Studio Code,Slouching,None,None
+2025-11-28 17:36:11,fixed,2.0709,0.5876,33.34,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1686,0.8485,46.40,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.2021,0.6173,40.76,13.00,Chrome,Slouching,None,None
+2025-11-28 17:36:11,fixed,2.2337,0.7298,38.57,14.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,1.9989,0.7589,41.19,15.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.2065,0.9848,53.95,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1072,0.8506,38.26,17.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.0869,1.1039,33.58,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1878,1.2404,52.45,19.00,Chrome,Good,None,None
+2025-11-28 17:36:11,fixed,2.1492,1.0130,50.79,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:11,fixed,2.1037,0.5204,30.61,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,1.9326,0.4534,51.27,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.2427,0.4553,43.27,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.0686,0.4008,31.83,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,1.9937,0.4895,33.43,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.2005,0.7309,45.79,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.0979,0.4385,31.21,7.00,Chrome,Good,None,None
+2025-11-28 17:36:11,fixed,2.1147,0.5442,36.95,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.0442,0.6193,32.10,9.00,Chrome,Good,None,None
+2025-11-28 17:36:11,fixed,2.0486,0.7454,53.46,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.0437,0.5929,45.70,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.2781,0.6975,33.68,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.0714,0.7175,45.18,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.2226,0.8195,47.49,14.00,Visual Studio Code,Slouching,None,None
+2025-11-28 17:36:11,fixed,2.1267,0.9715,50.00,15.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1819,0.8758,37.45,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1759,0.7834,52.22,17.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.0697,1.2649,42.81,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.0935,0.9684,46.85,19.00,Chrome,Good,None,None
+2025-11-28 17:36:11,fixed,2.2211,1.2842,44.08,20.00,Chrome,Good,Eye Rest,Dismiss
+2025-11-28 17:36:11,fixed,2.2427,0.4236,42.23,1.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,1.9931,0.5210,40.25,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1447,0.4290,30.12,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1436,0.4667,43.22,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.0217,0.4419,49.03,5.00,Chrome,Good,None,None
+2025-11-28 17:36:11,fixed,2.0161,0.4168,33.48,6.00,Chrome,Good,None,None
+2025-11-28 17:36:11,fixed,2.1560,0.5504,40.59,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,1.9448,0.7079,30.92,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.0210,0.6691,45.38,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.0773,0.5463,47.24,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1521,0.7389,47.76,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.2132,0.6691,52.35,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1696,0.7413,56.32,13.00,Chrome,Good,None,None
+2025-11-28 17:36:11,fixed,1.9281,0.9563,51.11,14.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.0951,0.8469,39.43,15.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1131,0.8795,36.10,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1652,1.2349,52.51,17.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1847,1.1523,32.41,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.0784,0.8979,45.72,19.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1920,1.0451,46.67,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:11,fixed,2.1934,0.4495,59.88,1.00,Chrome,Good,None,None
+2025-11-28 17:36:11,fixed,2.1004,0.5136,59.28,2.00,Chrome,Good,None,None
+2025-11-28 17:36:11,fixed,2.1968,0.5245,31.70,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.0856,0.4758,53.04,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1886,0.5080,30.93,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.0240,0.6172,56.06,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1771,0.4177,56.84,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1727,0.6516,32.69,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,1.9941,0.5315,38.42,9.00,Chrome,Good,None,None
+2025-11-28 17:36:11,fixed,1.9632,0.6419,30.62,10.00,Chrome,Good,None,None
+2025-11-28 17:36:11,fixed,1.9760,0.7071,58.14,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,1.8703,0.6281,57.56,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,1.9634,0.7791,54.05,13.00,Chrome,Good,None,None
+2025-11-28 17:36:11,fixed,2.0351,0.8383,44.59,14.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1108,0.7953,52.12,15.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1574,0.6101,55.24,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1832,0.8290,37.58,17.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1187,0.8965,49.26,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,1.9835,0.8080,59.27,19.00,Chrome,Good,None,None
+2025-11-28 17:36:11,fixed,2.1815,0.8989,56.94,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:11,fixed,2.1536,0.5157,50.81,1.00,Chrome,Good,None,None
+2025-11-28 17:36:11,fixed,1.9573,0.4769,46.05,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1694,0.5299,56.88,3.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1113,0.5493,46.71,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.2067,0.4825,53.25,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.0650,0.4470,33.79,6.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1424,0.5942,30.40,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.0199,0.5034,47.82,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,1.8972,0.6422,35.03,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1040,0.7496,45.93,10.00,Visual Studio Code,Slouching,None,None
+2025-11-28 17:36:11,fixed,1.9629,0.7706,48.83,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,1.9823,0.9366,41.59,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1061,0.8167,42.80,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1257,0.7220,41.07,14.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1271,0.8931,47.78,15.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1675,1.0785,33.66,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.2446,0.9456,45.82,17.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1790,0.7934,58.79,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,1.9125,0.8371,41.83,19.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.2146,1.2789,31.68,20.00,Visual Studio Code,Good,Eye Rest,Dismiss
+2025-11-28 17:36:11,fixed,2.1728,0.4369,31.20,1.00,Chrome,Good,None,None
+2025-11-28 17:36:11,fixed,2.0999,0.4857,37.61,2.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.0435,0.4958,47.00,3.00,Chrome,Good,None,None
+2025-11-28 17:36:11,fixed,1.9549,0.4906,48.95,4.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.0554,0.5522,49.60,5.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.0352,0.4317,59.24,6.00,Chrome,Good,None,None
+2025-11-28 17:36:11,fixed,2.1699,0.5040,49.90,7.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.0947,0.5551,35.30,8.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1728,0.5339,37.32,9.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.0718,0.6457,33.98,10.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.0366,0.6476,36.51,11.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.1646,0.7310,47.87,12.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.0318,0.9529,37.00,13.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.2364,0.6370,40.02,14.00,Visual Studio Code,Slouching,None,None
+2025-11-28 17:36:11,fixed,2.1309,1.0234,58.06,15.00,Chrome,Good,None,None
+2025-11-28 17:36:11,fixed,2.1646,0.8621,43.19,16.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,1.9857,0.7269,43.41,17.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,2.0288,1.0041,34.25,18.00,Visual Studio Code,Good,None,None
+2025-11-28 17:36:11,fixed,1.9967,1.0466,56.94,19.00,Chrome,Good,None,None

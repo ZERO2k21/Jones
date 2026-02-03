@@ -1,0 +1,35 @@
+Timestamp,Mode,Entropy,Jitter,Noise_dB,Time_Since_Break,Active_Window,Posture,Action_Proposed,User_Feedback
+2026-01-21 09:00:16,rl,1.0986,2.6070,-12.41,1.00,Jones - Antigravity - analysis.py,Good,None,None
+2026-01-21 09:01:16,rl,1.5668,49.5082,-12.43,2.00,Jones - Antigravity - analysis.py,Good,None,None
+2026-01-21 09:01:28,rl,1.7153,15.6695,-12.46,1.00,Jones - Antigravity - analysis.py,Camera Error,None,None
+2026-01-21 09:02:16,rl,1.5911,410.5376,-41.59,3.00,Jones - Antigravity - analysis.py,Good,None,None
+2026-01-21 09:03:20,rl,1.7314,21.5327,-12.52,4.00,Jones - Antigravity - analysis.py,Good,Stretch,Requested
+2026-01-21 09:04:20,rl,1.7898,1.5935,-12.50,1.00,Jones - Antigravity - posture_monitor.py,Camera Error,None,None
+2026-01-21 09:04:51,rl,1.3947,20.6739,-37.27,1.00,Jones - Antigravity - posture_monitor.py,Good,None,None
+2026-01-21 09:05:20,rl,1.3781,4.6902,-12.52,2.00,Jones - Antigravity - simulation_results_fixed.csv,Camera Error,None,None
+2026-01-21 09:05:51,rl,1.1106,14.1326,-26.28,2.00,Jones - Antigravity - simulation_results_fixed.csv,Good,None,None
+2026-01-21 09:06:20,rl,1.3781,47.3737,-12.54,3.00,Jones - Antigravity - simulation_results_fixed.csv,Camera Error,None,None
+2026-01-21 09:07:01,rl,1.1106,146.5941,-12.57,3.00,Jones - Antigravity - simulation_results_fixed.csv,Slouching,Posture Check,Requested
+2026-01-21 09:07:20,rl,1.3651,3.6610,-12.55,4.00,Jones - Antigravity - simulation_results_fixed.csv,Camera Error,None,None
+2026-01-21 09:08:01,rl,0.8309,2.9319,-12.58,1.00,Search,Good,None,None
+2026-01-21 09:08:20,rl,0.8932,10.2992,-12.57,5.00,Search,Camera Error,None,None
+2026-01-21 09:09:01,rl,0.9404,0.2813,-40.93,2.00,WhatsApp,Good,None,None
+2026-01-21 09:09:20,rl,1.0198,101.3967,-12.60,6.00,WhatsApp,Camera Error,None,None
+2026-01-21 09:10:01,rl,1.1420,69.9188,-39.60,3.00,WhatsApp,Good,None,None
+2026-01-21 09:10:20,rl,0.4396,0.8222,-12.60,7.00,WhatsApp,Camera Error,None,None
+2026-01-21 09:11:01,rl,0.6662,71.5073,-41.44,4.00,WhatsApp,Good,None,None
+2026-01-21 09:11:20,rl,0.6662,19.0349,-12.61,8.00,Jones - Antigravity - simulation_results_rl.csv,Camera Error,None,None
+2026-01-21 09:12:01,rl,1.2285,3.4886,-36.43,5.00,WhatsApp,Good,None,None
+2026-01-21 09:12:20,rl,1.0590,15.2958,-12.63,9.00,WhatsApp,Camera Error,None,None
+2026-01-21 09:13:01,rl,1.3302,26.7289,-31.87,6.00,WhatsApp,Good,None,None
+2026-01-21 09:13:20,rl,0.7337,5.1863,-12.64,10.00,WhatsApp,Camera Error,None,None
+2026-01-21 09:14:01,rl,0.8993,16.4978,-28.92,7.00,WhatsApp,Good,None,None
+2026-01-21 09:14:20,rl,0.8993,16.4978,-11.47,11.00,Jones - Antigravity - simulation_results_rl.csv,Camera Error,None,None
+2026-01-21 09:15:01,rl,0.8993,16.4978,-11.87,8.00,Jones - Antigravity - simulation_results_rl.csv,Good,None,None
+2026-01-21 09:15:20,rl,0.8993,2.2479,-12.14,12.00,Jones - Antigravity - simulation_results_rl.csv,Camera Error,None,None
+2026-01-21 09:16:01,rl,0.8993,2.2479,-10.99,9.00,Jones - Antigravity - simulation_results_rl.csv,Good,None,None
+2026-01-21 09:16:20,rl,0.8993,2.2479,-11.98,13.00,Jones - Antigravity - simulation_results_rl.csv,Camera Error,None,None
+2026-01-21 09:17:05,rl,0.8993,2.2479,-10.80,10.00,Jones - Antigravity - simulation_results_rl.csv,Good,Eye Rest,Requested
+2026-01-21 09:17:20,rl,0.9435,2.2479,-11.58,14.00,Jones - Antigravity - simulation_results_rl.csv,Camera Error,None,None
+2026-01-21 09:18:05,rl,0.9435,2.2479,-11.86,1.00,Jones - Antigravity - simulation_results_rl.csv,Good,None,None
+2026-01-21 09:18:20,rl,0.9435,2.2479,-11.60,15.00,Micro-Break Recommendation,Camera Error,None,None

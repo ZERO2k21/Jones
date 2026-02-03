@@ -1,0 +1,13 @@
+Strategy,Intervention,Count,Percentage,Acceptance_Rate
+RL Agent,Eye Rest,41,1.8981481481481481,7.317073170731707
+RL Agent,Stretch,245,11.342592592592593,14.69387755102041
+RL Agent,Hydrate,55,2.5462962962962963,25.454545454545453
+RL Agent,Posture,33,1.5277777777777777,3.0303030303030303
+Fixed Schedule,Eye Rest,105,4.861111111111112,55.23809523809524
+Fixed Schedule,Stretch,0,0.0,0.0
+Fixed Schedule,Hydrate,0,0.0,0.0
+Fixed Schedule,Posture,0,0.0,0.0
+Random Baseline,Eye Rest,81,3.75,22.22222222222222
+Random Baseline,Stretch,66,3.0555555555555554,30.303030303030305
+Random Baseline,Hydrate,72,3.3333333333333335,29.166666666666668
+Random Baseline,Posture,0,0.0,0.0
